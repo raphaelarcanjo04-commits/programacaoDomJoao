@@ -1,0 +1,66 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPKHy86NmN5PZW5lZDQRKRj",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/raphaelarcanjo04-commits/programacaoDomJoao/blob/main/compara%C3%A7%C3%A3o%202.0\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 13,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "OS7DPnmMpmhT",
+        "outputId": "d0b4f501-9367-4e6c-e6dd-a801f601a4d5"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "seu numero e...\n",
+            "digite o primeiro numero: 3\n",
+            "digite o segundo numero: 8\n",
+            "digite o terceiro numero: 9\n",
+            "terceiro e maior o segundo e do meio o primeiro e o ultimo \n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"seu numero e...\")\n",
+        "primeiroNumero = input(\"digite o primeiro numero: \")\n",
+        "segundoNumero = input(\"digite o segundo numero: \")\n",
+        "terceiroNumero = input(\"digite o terceiro numero: \")\n",
+        "if primeiroNumero > segundoNumero > terceiroNumero:\n",
+        "  print(\"primeiro e maior o segundo e do meio o terceiro e o ultimo \")\n",
+        "if segundoNumero > primeiroNumero > terceiroNumero:\n",
+        "  print(\"segundo e maior o primeiro e do meio o terceiro e o ultimo \")\n",
+        "if terceiroNumero > segundoNumero > primeiroNumero:\n",
+        "  print(\"terceiro e maior o segundo e do meio o primeiro e o ultimo \")"
+      ]
+    }
+  ]
+}
